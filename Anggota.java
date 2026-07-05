@@ -37,6 +37,6 @@ public class Anggota {
             peran = "Tidak Diketahui";
         }
         
-        System.out.println("[Tipe: " + kodeUnik.toUpperCase() + "] " + peran + " -> ID: " + id + " | Nama: " + nama); // Cetak hasil akhir ke layar
+        System.out.println("[Tipe: " + kodeUnik + "] " + peran + " -> ID: " + id + " | Nama: " + nama); // Cetak hasil akhir ke layar
     }
 }
